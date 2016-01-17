@@ -8,3 +8,4 @@ When the script is run:
 3. Creates rdkit tables with molecules (mols_rdkit) and fingerprints (fps_rdkit).
 
 It takes several hours for the script to finish.
+
