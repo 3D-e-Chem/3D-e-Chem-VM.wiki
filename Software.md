@@ -1,11 +1,43 @@
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Knime](#knime)
+	- [GPCRDB nodes](#gpcrdb-nodes)
+	- [Modified tanimoto distance](#modified-tanimoto-distance)
+- [RDkit](#rdkit)
+- [Kripo](#kripo)
+- [Upgrading](#upgrading)
+	- [Performing a self upgrade](#performing-a-self-upgrade)
+	- [Replacing VM](#replacing-vm)
+
+<!-- /TOC -->
+
 # Knime
 
 The Knime analytics platform (https://www.knime.org/knime) has been installed with all the free extensions.
 It can be launch using desktop icon or from the terminal with `knime` command.
 
+The following Knime extensions are available:
+
+## GPCRDB nodes
+
+Fetch data from http://gpcrdb.org
+
+See https://github.com/3D-e-Chem/knime-gpcrdb for more information.
+
+## Modified tanimoto distance
+
+Calculating distance of bitvector using Modifed Tanimoto similarity index.
+
+See https://github.com/3D-e-Chem/knime-modified-tanimoto for more information.
+
 # RDkit
 
 RDkit (http://rdkit.org) has been installed with Python bindings and PostgreSQL cartridge. It can be used in Python scripts, Knime workflows or Postgresql tables.
+
+# Kripo
+
+Python package called `modifiedtanimoto` to use Kripo fingerprints is installed.
+See https://github.com/3D-e-Chem/python-modified-tanimoto for more information.
 
 # Upgrading
 
