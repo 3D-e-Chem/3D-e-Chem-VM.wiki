@@ -6,8 +6,6 @@
 - [RDkit](#rdkit)
 - [Kripo](#kripo)
 - [Upgrading](#upgrading)
-	- [Performing a self upgrade](#performing-a-self-upgrade)
-	- [Replacing VM](#replacing-vm)
 
 <!-- /TOC -->
 
@@ -41,24 +39,4 @@ See https://github.com/3D-e-Chem/python-modified-tanimoto for more information.
 
 # Upgrading
 
-The VM can be upgraded in 2 ways.
-
-## Performing a self upgrade
-
-By running following command in a terminal inside the VM:
-
-```
-sudo vagrant_upgrade
-```
-
-This will run the latest provision scripts.
-
-## Replacing VM
-
-Destroying the current one and downloading a new one. By running following commands in vagrant prompt:
-
-```
-vagrant destroy
-vagrant box update --box nlesc/3d-e-chem
-vagrant up
-```
+See https://github.com/NLeSC/Chemical-Analytics-Platform/wiki/Cheatsheet#upgrading
