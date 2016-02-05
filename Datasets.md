@@ -1,6 +1,6 @@
 # Chembl
 
-The [https://www.ebi.ac.uk/chembldb/](Chembl) Postgresql database can be created in the virtual machine using the `chembl_create` script.
+The [Chembl](https://www.ebi.ac.uk/chembldb/) Postgresql database can be created in the virtual machine using the `chembl_create` script.
 
 When the script is run:
 1. Downloads Chembl dump
@@ -9,3 +9,14 @@ When the script is run:
 
 It takes several hours for the script to finish.
 
+
+# Kripo
+
+A tiny data set is available in `/data/kripo/tiny` directory.
+
+* fragments.sqlite - Fragments sqlite database containing a small number of fragments with their smiles string and molblock.
+* fingerprints.sqlite - Fingerprints sqlite database with fingerprint stored as [fastdumped intbitset](http://intbitset.readthedocs.org/en/latest/index.html#intbitset.intbitset.fastdump)
+* distances.h5 - HDF5 file with distance matrix of fingerprints using modified tanimoto coefficient 
+
+The data set can be queried using the `kripodb` command line utility, 
+see https://github.com/3D-e-Chem/kripodb for more information.
