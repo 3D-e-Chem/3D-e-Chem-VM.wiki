@@ -32,10 +32,10 @@ See https://github.com/3D-e-Chem/knime-modified-tanimoto for more information.
 
 RDkit (http://rdkit.org) has been installed with Python bindings and PostgreSQL cartridge. It can be used in Python scripts, Knime workflows or Postgresql tables.
 
-# Kripo
+# KripoDB
 
-Python package called `modifiedtanimoto` to use Kripo fingerprints is installed.
-See https://github.com/3D-e-Chem/python-modified-tanimoto for more information.
+Python package called `kripodb` to use Kripo fragments, fingerprints and distance matrices is installed.
+See https://github.com/3D-e-Chem/kripodb for more information.
 
 # Upgrading
 
