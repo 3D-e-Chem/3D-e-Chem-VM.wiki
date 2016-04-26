@@ -13,11 +13,21 @@ It takes several hours for the script to finish.
 
 # Kripo
 
+The data sets can be queried using the `kripodb` command line utility, 
+see https://github.com/3D-e-Chem/kripodb for more information.
+
+## Tiny
 A tiny data set is available in `/data/kripo/tiny` directory.
 
 * fragments.sqlite - Fragments sqlite database containing a small number of fragments with their smiles string and molblock.
 * fingerprints.sqlite - Fingerprints sqlite database with fingerprint stored as [fastdumped intbitset](http://intbitset.readthedocs.org/en/latest/index.html#intbitset.intbitset.fastdump)
 * distances.h5 - HDF5 file with distance matrix of fingerprints using modified tanimoto coefficient 
 
-The data set can be queried using the `kripodb` command line utility, 
-see https://github.com/3D-e-Chem/kripodb for more information.
+## GPCR
+
+A GPCR data set is available in `/data/kripo/gpcr` directory.
+All fragments based on GPCR proteins compared with all proteins in PDB.
+
+* kripo.gpcrandhits.sqlite - Fragments sqlite database
+* kripo.gpcr.h5 - HDF5 file with distance matrix
+ 
