@@ -3,6 +3,7 @@
 - [Knime](#knime)
 	- [GPCRDB nodes](#gpcrdb-nodes)
 	- [Modified tanimoto distance](#modified-tanimoto-distance)
+	- [ss-TEA score](#ss-tea-score)
 - [RDkit](#rdkit)
 - [Kripo](#kripo)
 - [Upgrading](#upgrading)
@@ -27,6 +28,13 @@ See https://github.com/3D-e-Chem/knime-gpcrdb for more information.
 Calculating distance of bitvector using Modifed Tanimoto similarity index.
 
 See https://github.com/3D-e-Chem/knime-modified-tanimoto for more information.
+
+## ss-TEA score
+
+Calculates subfamily specific two entropy analysis (ss-TEA) score.
+The ss-TEA can identify specific ligand binding residue positions for any receptor, predicated on high quality sequence information.
+
+See https://github.com/3D-e-Chem/knime-sstea for more information.
 
 # RDkit
 
