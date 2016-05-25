@@ -4,6 +4,7 @@
 	- [GPCRDB nodes](#gpcrdb-nodes)
 	- [Modified tanimoto distance](#modified-tanimoto-distance)
 	- [ss-TEA score](#ss-tea-score)
+	- [KLIFS](#klifs)
 - [RDkit](#rdkit)
 - [Kripo](#kripo)
 - [Upgrading](#upgrading)
@@ -35,6 +36,10 @@ Calculates subfamily specific two entropy analysis (ss-TEA) score.
 The ss-TEA can identify specific ligand binding residue positions for any receptor, predicated on high quality sequence information.
 
 See https://github.com/3D-e-Chem/knime-sstea for more information.
+
+## KLIFS
+
+Knime plugin for retrieving data from KLIFS (http://klifs.vu-compmedchem.nl). KLIFS is a structural kinase-ligand interaction database. For more information regarding KLIFS see the [website](http://klifs.vu-compmedchem.nl).
 
 # RDkit
 
