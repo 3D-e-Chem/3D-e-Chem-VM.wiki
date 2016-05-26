@@ -31,6 +31,7 @@ All fragments based on GPCR proteins compared with all proteins in PDB.
 * kripo.gpcrandhits.sqlite - Fragments sqlite database
 * kripo.gpcr.h5 - HDF5 file with distance matrix
  
+The data set has been published at [![DOI](https://zenodo.org/badge/doi/10.5281/zenodo.50835.svg)](http://dx.doi.org/10.5281/zenodo.50835)
 ## PDB
 
 The PDB fragment data set is available in `/data/kripo/pdb` directory.
