@@ -1,6 +1,9 @@
 # Chembl
 
-The [Chembl](https://www.ebi.ac.uk/chembldb/) Postgresql database can be created in the virtual machine using the `chembl_create` script.
+The [Chembl](https://www.ebi.ac.uk/chembldb/) Postgresql database can be created in the virtual machine by running the following script:
+```
+chembldb_create <chembl_version>
+```
 
 When the script is run:
 
@@ -10,6 +13,10 @@ When the script is run:
 
 It takes several hours for the script to finish.
 
+Connect to database on the command line using (replace &lt;chembl version&gt; with version printed by script):
+```
+PGPASSWORD=chembl psql -h localhost -U chembl chembl_<chembl version>
+```
 
 # Kripo
 
