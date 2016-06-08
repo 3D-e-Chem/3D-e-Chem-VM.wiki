@@ -51,6 +51,10 @@ All fragments form all proteins in PDB compared with all.
 
 At `/data/kripo/KRIPO_3rze_2aot.pse`, it was derived from the [[Kripo bioisosteric replacement workflow|Workflows#kripo_bioisosteric_replacement_workflow]]
 
+The Pymol session can by opened with [PyMol](https://github.com/NLeSC/Chemical-Analytics-Platform/wiki/Cheatsheet#applications).
+
 # GPCRDB
 
 `/data/gpcrdb/aminergic_alignment.pse` is a Pymol session with aminergic alignment. The alignment was made using the [[GPCRDB Knime nodes|Software#gpcrdb-nodes]]
+
+The Pymol session can by opened with [PyMol](https://github.com/NLeSC/Chemical-Analytics-Platform/wiki/Cheatsheet#applications).
