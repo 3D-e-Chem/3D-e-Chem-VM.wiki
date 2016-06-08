@@ -18,3 +18,9 @@ Workflows which have been made to produce scientific results in the project. The
 
 Customizable KNIME workflow to extract GPCR ligands from ChEMBL and preparation for virtual screening.
 See https://github.com/3D-e-Chem/Chemdb4VS
+
+## KRIPO_bioisosteric_replacement_workflow
+
+Bioisosteric replacement workflow using [[Kripo Knime nodes|Software#kripodb]].
+
+See https://github.com/3D-e-Chem/knime-kripodb/blob/master/examples/KRIPO_bioisosteric_replacement_workflow.zip
