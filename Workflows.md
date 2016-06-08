@@ -3,6 +3,7 @@
 - [Example workflows](#example-workflows)
 - [3D-e-Chem workflows](#3d-e-chem-workflows)
 	- [Chemdb4VS](#chemdb4vs)
+	- [KRIPO_bioisosteric_replacement_workflow](#kripo_bioisosteric_replacement_workflow)
 
 <!-- /TOC -->
 
