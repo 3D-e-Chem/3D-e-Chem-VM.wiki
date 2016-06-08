@@ -49,7 +49,7 @@ All fragments form all proteins in PDB compared with all.
 
 ## Pymol session with 3rze + 2aot Kripo fragment alignment
 
-At /data/kripo/KRIPO_3rze_2aot.pse, it was derived from the [[Kripo bioisosteric replacement workflow|Workflows#kripo_bioisosteric_replacement_workflow]]
+At `/data/kripo/KRIPO_3rze_2aot.pse`, it was derived from the [[Kripo bioisosteric replacement workflow|Workflows#kripo_bioisosteric_replacement_workflow]]
 
 # GPCRDB
 
