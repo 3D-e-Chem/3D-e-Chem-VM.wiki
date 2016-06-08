@@ -47,3 +47,10 @@ All fragments form all proteins in PDB compared with all.
 * kripo.sqlite - Fragments sqlite database
 * Distance matrix is too big to ship with VM so use http://3d-e-chem.vu-compmedchem.nl/kripodb webservice url to query.
 
+## Pymol session with 3rze + 2aot Kripo fragment alignment
+
+At /data/kripo/KRIPO_3rze_2aot.pse, it was derived from the [[Kripo bioisosteric replacement workflow|Workflows#kripo_bioisosteric_replacement_workflow]]
+
+# GPCRDB
+
+`/data/gpcrdb/aminergic_alignment.pse` is a Pymol session with aminergic alignment. The alignment was made using the [[GPCRDB Knime nodes|Software#gpcrdb-nodes]]
