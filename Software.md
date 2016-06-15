@@ -52,4 +52,26 @@ See https://github.com/3D-e-Chem/kripodb for more information.
 
 # Upgrading
 
-See https://github.com/NLeSC/Chemical-Analytics-Platform/wiki/Cheatsheet#upgrading
+The VM can be upgraded in 2 ways.
+
+## Performing a self upgrade
+
+By running following command in a terminal inside the VM:
+
+```
+sudo vagrant_upgrade
+```
+
+This will run the latest provisioning scripts.
+
+Make sure there are no applications open, as the application or machine might need to be restarted.
+
+## Replacing VM
+
+Destroying the current one and downloading a new one. By running following commands in vagrant prompt:
+
+```
+vagrant destroy
+vagrant box update --box nlesc/3d-e-chem
+vagrant up
+```
