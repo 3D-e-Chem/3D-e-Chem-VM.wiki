@@ -50,6 +50,11 @@ RDkit (http://rdkit.org) has been installed with Python bindings and PostgreSQL 
 Python package called `kripodb` to use Kripo fragments, fingerprints and distance matrices is installed.
 See https://github.com/3D-e-Chem/kripodb for more information.
 
+# Sygma
+
+The SyGMa KNIME nodes for the Systematic Generation of potential Metabolites.
+See https://github.com/ridderl/sygma for more information.
+
 # Upgrading
 
 The VM can be upgraded in 2 ways.
