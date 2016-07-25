@@ -5,6 +5,7 @@
 	- [Modified tanimoto distance](#modified-tanimoto-distance)
 	- [ss-TEA score](#ss-tea-score)
 	- [KLIFS](#klifs)
+        - [SyGMa](#sygma)
 - [RDkit](#rdkit)
 - [Kripo](#kripo)
 - [Upgrading](#upgrading)
@@ -41,6 +42,11 @@ See https://github.com/3D-e-Chem/knime-sstea for more information.
 
 Knime plugin for retrieving data from KLIFS (http://klifs.vu-compmedchem.nl). KLIFS is a structural kinase-ligand interaction database. For more information regarding KLIFS see the [website](http://klifs.vu-compmedchem.nl).
 
+## SyGMa
+
+The SyGMa KNIME nodes for the Systematic Generation of potential Metabolites.
+See https://github.com/ridderl/sygma for more information.
+
 # RDkit
 
 RDkit (http://rdkit.org) has been installed with Python bindings and PostgreSQL cartridge. It can be used in Python scripts, Knime workflows or Postgresql tables.
@@ -49,11 +55,6 @@ RDkit (http://rdkit.org) has been installed with Python bindings and PostgreSQL 
 
 Python package called `kripodb` to use Kripo fragments, fingerprints and distance matrices is installed.
 See https://github.com/3D-e-Chem/kripodb for more information.
-
-# Sygma
-
-The SyGMa KNIME nodes for the Systematic Generation of potential Metabolites.
-See https://github.com/ridderl/sygma for more information.
 
 # Upgrading
 
