@@ -44,7 +44,7 @@ The data set has been published at [![DOI](https://zenodo.org/badge/doi/10.5281/
 The PDB fragment data set is available in `/data/kripo/pdb` directory.
 All fragments form all proteins in PDB compared with all.
 
-* kripo.sqlite - Fragments sqlite database
+* kripo.sqlite - Fragments sqlite database, fetched from http://3d-e-chem.vu-compmedchem.nl/kripodb/fragments.sqlite.
 * Distance matrix is too big to ship with VM so use http://3d-e-chem.vu-compmedchem.nl/kripodb webservice url to query.
 
 ## Pymol session with 3rze + 2aot Kripo fragment alignment
