@@ -7,7 +7,7 @@
 	- [KLIFS](#klifs)
         - [SyGMa](#sygma)
 - [RDkit](#rdkit)
-- [Kripo](#kripo)
+- [KripoDB](#kripodb)
 - [Upgrading](#upgrading)
 
 <!-- /TOC -->
