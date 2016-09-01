@@ -1,12 +1,12 @@
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
 - [Knime](#knime)
-	- [GPCRDB nodes](#gpcrdb-nodes)
-	- [Modified tanimoto distance](#modified-tanimoto-distance)
-	- [ss-TEA score](#ss-tea-score)
-	- [KLIFS](#klifs)
-	- [KripoDB](#knime-kripodb)
-	- [SyGMa](#sygma)
+  - [GPCRDB nodes](#gpcrdb-nodes)
+  - [Modified tanimoto distance](#modified-tanimoto-distance)
+  - [ss-TEA score](#ss-tea-score)
+  - [KLIFS](#klifs)
+  - [KripoDB](#knime-kripodb)
+  - [SyGMa](#sygma)
 - [RDkit](#rdkit)
 - [KripoDB](#kripodb)
 - [Upgrading](#upgrading)
