@@ -5,7 +5,7 @@
   - [Modified tanimoto distance](#modified-tanimoto-distance)
   - [ss-TEA score](#ss-tea-score)
   - [KLIFS](#klifs)
-  - [KripoDB](#knime-nodes)
+  - [KripoDB nodes](#knime-nodes)
   - [SyGMa](#sygma)
 - [RDkit](#rdkit)
 - [KripoDB](#kripodb)
