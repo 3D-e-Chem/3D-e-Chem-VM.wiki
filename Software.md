@@ -42,6 +42,10 @@ See https://github.com/3D-e-Chem/knime-sstea for more information.
 
 Knime plugin for retrieving data from KLIFS (http://klifs.vu-compmedchem.nl). KLIFS is a structural kinase-ligand interaction database. For more information regarding KLIFS see the [website](http://klifs.vu-compmedchem.nl).
 
+## KripoDB
+
+KripoDB KNIME nodes for retrieving fragment information and similar fragments based on Kripo fingerprints.
+
 ## SyGMa
 
 The SyGMa KNIME nodes for the Systematic Generation of potential Metabolites.
