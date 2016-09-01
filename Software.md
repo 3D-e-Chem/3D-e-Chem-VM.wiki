@@ -45,7 +45,7 @@ Knime plugin for retrieving data from KLIFS (http://klifs.vu-compmedchem.nl). KL
 
 ## KNIME KripoDB
 
-KripoDB KNIME nodes for retrieving fragment information and similar fragments based on Kripo fingerprints.
+KripoDB KNIME nodes for retrieving fragment information and similar fragments based on Kripo protein-ligand interaction pharmacophore fingerprints.
 Make use of [KripoDB](#kripodb) Python library.
 
 ## SyGMa
